@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* body {
+
+        } */
+
+        .container {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .box {
+
+            align-items: center;
+            vertical-align: middle;
+            /* align-self: left; */
+
+        }
+
+        .left {
+            width: 250px;
+            height: 250px;
+            border: 200;
+            opacity: 0.9;
+            background-color: rgb(52, 253, 156);
+
+        }
+
+        .right {
+
+            opacity: 0.9;
+            background-color: rgb(89, 183, 245);
+
+
+        }
+    </style>
+</head>
+
+<body background="ncit_pic.webp">
+
+    <div class="container">
+        <div class="box left">
+            <h2 align="middle">Loging</h2>
+            <form action="sumit.php" method="post">
+                <label for="username">User Name</label> <input type="text" name="username" id="username" value=""
+                    placeholder="Simanta">
+                <br> <br>
+                <label for="password">Password</label> <input type="password" name="password" id=""
+                    placeholder="Eg:12345678"> <br> <br>
+                <a href="forgot.html"> Forgot Password</a>
+            </form>
+            <form action="">
+
+            </form>
+
+
+        </div>
+        <div class="container">
+            <div class="box right">
+                <form action="submit.php" method="post">
+                    <H2 align="middle">Admission form</H2>
+                    <label for="firstname">First Name</label> <input type="text" name="firstname" id=""
+                        placeholder="Simanta"> <br> <br>
+
+                    <label for="lastname">Last Name</label> <input type="text" name="lastname" id=""
+                        placeholder="Kasaju"> <br><br>
+
+                    <label for="email">Email</label> <input type="email" name="" id="email"> <br><br>
+
+                    <label for="password">Password</label> <input type="password" name="password" id=""
+                        placeholder="Eg:12345678"> <br><br>
+
+                    <label for="dob">DOB</label> <input type="date" name="date" id="dob" value="09//9/1994"> <br> <br>
+
+                    <label>Contact Number:</label>
+                    <input type="number" name="phone" maxlength="10" pattern="[0-9]{10}" inputmode="numeric">
+
+                    <br><br>
+                    <label for="state">State</label> <input type="text" name="" id="state"><br>
+                    <br>
+                    <label for="photo">Photo</label> <input type="file" name="" id="photo" type="image"> <br><br>
+                    Gender
+                    <input type="radio" name="gender" id="gender">Male
+                    <input type="radio" name="gender" id="gender">Female
+                    <input type="radio" name="gender" id="gender">Other
+                    <br><br>
+                    Faculty <input type="checkbox" name="" id="subject"> BCA
+                    <input type="checkbox" name="" id="subject">BBS
+                    <input type="checkbox" name="" id="subject">+2 <br><br>
+
+                    <label for="nationality">Nationality:</label>
+
+                    <select id="nationality" name="nationality">
+                        <option value="Nepali">Nepali</option>
+                        <option value="India">Indian</option>
+                    </select> <br><br>
+                    <label for="message">message</label> <textarea name="message" id="message"></textarea> <br><br>
+                    <label for="term&condition"> Term & Condition</label>
+                    <label>
+                        <input type="radio" name="opinion" value="agree"> Agree
+                        <input type="radio" name="opinion" value="disagree">I Disagree
+
+                    </label> <br><br>
+
+                    <input type="submit" name="" id="" value="Signup" align="middle">
+                    <input type="reset" name="" id="" value="Clear" align="middle">
+
+
+            </div>
+
+        </div>
+
+
+
+
+
+</body>
+
+</html>
