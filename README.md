@@ -24,12 +24,10 @@ A simple front-end web project built with HTML and CSS that displays a dual-colu
 2. Open the `.html` file (e.g., `student-login-admission-form.html`) in any web browser (Chrome, Edge, Firefox).
 
 ## Preview
-*(Tip: Upload your screenshot to the repo as `preview.png` and keep the line below)*
 ![Form Preview](<img width="525" height="476" alt="image" src="https://github.com/user-attachments/assets/2833e381-abce-44f1-99c1-421c2a7ee506" />
 
 )
 
-<img width="525" height="476" alt="image" src="https://github.com/user-attachments/assets/2833e381-abce-44f1-99c1-421c2a7ee506" />
 
 
 
@@ -57,9 +55,7 @@ A clean HTML form structured inside a bordered table layout, built to practice s
 2. Open the `.html` file (e.g., `table-user-info.html`) in any web browser.
 
 ## Preview
-*(Tip: Upload your screenshot to the repo as `preview.png` and keep the line below)*
 ![Form Preview]( <img width="283" height="265" alt="image" src="https://github.com/user-attachments/assets/184e96e2-3d69-4150-8bc2-5eef8d81f35d" />
 
 )
- <img width="283" height="265" alt="image" src="https://github.com/user-attachments/assets/184e96e2-3d69-4150-8bc2-5eef8d81f35d" />
 
