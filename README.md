@@ -25,9 +25,11 @@ A simple front-end web project built with HTML and CSS that displays a dual-colu
 
 ## Preview
 *(Tip: Upload your screenshot to the repo as `preview.png` and keep the line below)*
-![Form Preview](<img width="525" height="476" alt="image" src="https://github.com/user-attachments/assets/c95fff43-09b4-4412-bf83-8be214842de1" />
+![Form Preview](<img width="525" height="476" alt="image" src="https://github.com/user-attachments/assets/2833e381-abce-44f1-99c1-421c2a7ee506" />
+
 )
 
+<img width="525" height="476" alt="image" src="https://github.com/user-attachments/assets/2833e381-abce-44f1-99c1-421c2a7ee506" />
 
 
 
