@@ -59,3 +59,32 @@ A clean HTML form structured inside a bordered table layout, built to practice s
 
 )
 
+# -----------------------------------------------------------------------------------------------------------------------------------------
+
+# HTML Student Registration Form
+
+A structured HTML registration page built using `<fieldset>` and `<legend>` elements to organize user details into clear, logical sections.
+
+## Features
+- **Grouped Sections (`<fieldset>` & `<legend>`):**
+  - **Personal Info:** Text inputs for Firstname, Lastname, Age, and Email; Phone input with country code selector (`+977`); Address dropdown (`KTM`); and Gender radio buttons.
+  - **Credential:** Username and Password input fields.
+  - **Interest:** Checkboxes for Hobbies (Cricket, Music, Football) and radio buttons for Faculty selection (IT, BCA, Engineering).
+- **Additional Details & Uploads:**
+  - Read-only or default College field (`NCIT`)
+  - Single file upload (`Photo`) and multiple file upload (`Document`)
+  - Multi-line `<textarea>` for custom messages
+- **Form Controls:** Includes `Submit`, `Reset`, and `OK` action buttons.
+
+## Technologies Used
+- **HTML5** (`<form>`, `<fieldset>`, `<legend>`, `<input>`, `<select>`, `<textarea>`)
+
+## How to Run
+1. Clone or download this repository to your computer.
+2. Open the `.html` file (e.g., `.student-registration-fieldset-form.html`) in any web browser.
+
+## Preview
+<img width="480" height="482" alt="image" src="https://github.com/user-attachments/assets/fa4ffedd-1fb1-40c6-8341-f128c1bbc808" />
+
+# Code download 
+https://github.com/Surendra-Kumar-SK/Form.git
