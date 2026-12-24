@@ -25,7 +25,39 @@ A simple front-end web project built with HTML and CSS that displays a dual-colu
 
 ## Preview
 *(Tip: Upload your screenshot to the repo as `preview.png` and keep the line below)*
-![Form Preview](preview.png)
+![Form Preview](<img width="525" height="476" alt="image" src="https://github.com/user-attachments/assets/c95fff43-09b4-4412-bf83-8be214842de1" />
+)
 
-<img width="525" height="476" alt="image" src="https://github.com/user-attachments/assets/c95fff43-09b4-4412-bf83-8be214842de1" />
+
+
+
+-------------------------------------------------------------------------------------------------------------------------------------------
+# HTML Table User Information Form
+
+A clean HTML form structured inside a bordered table layout, built to practice standard form input controls and table cell merging (`colspan`).
+
+## Features
+- **Table-Based Layout:** Organizes labels and inputs neatly under **Name** and **Value** column headers.
+- **Form Input Types:**
+  - **Text Input:** Single-line field for the user's name.
+  - **Radio Buttons:** Mutually exclusive options for Sex (Male / Female).
+  - **Dropdown Menu (`<select>`):** Selection list for Eye Color (e.g., Green).
+  - **Checkboxes:** Multiple-choice options (*Over 6 feet tall*, *Over 20 pounds*).
+  - **Textarea:** Multi-line box spanning across both columns (`colspan="2"`) for describing athletic ability.
+  - **Submit Button:** Centered button labeled *"Enter my information"* spanning both columns.
+
+## Technologies Used
+- **HTML5** (`<form>`, `<table>`, `<input>`, `<select>`, `<textarea>`, `colspan`)
+- **CSS3** (Table borders and header background styling)
+
+## How to Run
+1. Clone or download this repository to your computer.
+2. Open the `.html` file (e.g., `table-user-info.html`) in any web browser.
+
+## Preview
+*(Tip: Upload your screenshot to the repo as `preview.png` and keep the line below)*
+![Form Preview]( <img width="283" height="265" alt="image" src="https://github.com/user-attachments/assets/184e96e2-3d69-4150-8bc2-5eef8d81f35d" />
+
+)
+ <img width="283" height="265" alt="image" src="https://github.com/user-attachments/assets/184e96e2-3d69-4150-8bc2-5eef8d81f35d" />
 
