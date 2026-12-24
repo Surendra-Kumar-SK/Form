@@ -1,194 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
     <title>Document</title>
 </head>
 <body>
 
-    <h1>Complete HTML Form - All Tags & Attributes</h1>
+    <h2>Different Color Writing Practices</h2>
 
-    <form>
-        <fieldset border="2" >
-            <legend>Text Inputs</legend>
-            <p>
-                <label for="full-name">Full Name:</label><br>
-                <input type="text" id="full-name" placeholder="John Doe">
-            </p>
-            <p>
-                <label for="email">Email:</label><br>
-                <input type="email" id="email" placeholder="you@example.com">
-            </p>
-            <p>
-                <label for="password">Password:</label><br>
-                <input type="password" id="password" placeholder="Min. 8 characters">
-            </p>
-            <p>
-                <label for="phone">Phone:</label><br>
-                <input type="tel" id="phone" placeholder="+977-98XXXXXXXX">
-            </p>
-            <p>
-                <label for="website">Website:</label><br>
-                <input type="url" id="website" placeholder="https://yoursite.com">
-            </p>
-            <p>
-                <label for="search">Search:</label><br>
-                <input type="search" id="search" placeholder="Try typing HTML...">
-            </p>
-            <p>
-                <label for="student-id">Student ID (readonly):</label><br>
-                <input type="text" id="student-id" value="STU-2024-0042" readonly>
-            </p>
-            <p>
-                <label for="admin-code">Admin Code (disabled):</label><br>
-                <input type="text" id="admin-code" value="LOCKED" disabled>
-            </p>
-        </fieldset>
+    <p style="color: red;">
+        Example 1: This text uses a Color Name (red).
+    </p>
 
-        <fieldset>
-            <legend>Numeric, Date & Time</legend>
-            <p>
-                <label for="age">Age:</label><br>
-                <input type="number" id="age" value="18">
-            </p>
-            <p>
-                <label for="score">Score (0-100):</label><br>
-                <input type="range" id="score" min="0" max="100" value="50" oninput="this.nextElementSibling.value = this.value">
-                <output>50</output>
-            </p>
-            <p>
-                <label for="dob">Date of Birth:</label><br>
-                <input type="date" id="dob">
-            </p>
-            <p>
-                <label for="class-time">Class Time:</label><br>
-                <input type="time" id="class-time">
-            </p>
-            <p>
-                <label for="exam-datetime">Exam Date & Time:</label><br>
-                <input type="datetime-local" id="exam-datetime">
-            </p>
-            <p>
-                <label for="join-month">Join Month:</label><br>
-                <input type="month" id="join-month">
-            </p>
-            <p>
-                <label for="lab-week">Lab Week:</label><br>
-                <input type="week" id="lab-week">
-            </p>
-            <p>
-                <label for="theme-color">Theme Color:</label><br>
-                <input type="color" id="theme-color" value="yellow">
-            </p>
-        </fieldset>
+    <p style="color: #0000FF;">
+        Example 2: This text uses a Hex Code (#0000FF).
+    </p>
 
+    <p style="color: rgb(0, 128, 0);">
+        Example 3: This text uses RGB (0, 128, 0).
+    </p>
 
-        <fieldset>
-            <legend>Select, Optgroup & Option</legend>
-            <p>
-                <label for="department">Department:</label><br>
-                <select id="department">
-                    <option value="">-- Choose --</option>
-                    <optgroup label="Technical">
-                        <option value="cse">CSE</option>
-                        <option value="it">IT</option>
-                    </optgroup>
-                </select>
-            </p>
-            <p>
-                <label for="skills">Skills (hold Ctrl to select multiple):</label><br>
-                <select id="skills" multiple size="5">
-                    <option value="html" selected>HTML</option>
-                    <option value="css">CSS</option>
-                    <option value="javascript">JavaScript</option>
-                    <option value="php">PHP</option>
-                    <option value="sql">SQL</option>
-                </select>
-            </p>
-        </fieldset>
+    <p style="color: rgba(255, 0, 0, 0.5);">
+        Example 4: This text uses RGBA (255, 0, 0, 0.5).
+    </p>
 
-
-
-        <fieldset>
-            <legend>Radio & Checkbox</legend>
-            <p>
-                Gender:<br>
-                <input type="radio" name="gender" id="gender-male" value="male"><label for="gender-male">Male</label>
-                <input type="radio" name="gender" id="gender-female" value="female"><label for="gender-female">Female</label>
-                <input type="radio" name="gender" id="gender-other" value="other" checked><label for="gender-other">Other</label>
-            </p>
-            <p>
-                Interests:<br>
-                <input type="checkbox" id="int-coding" value="coding"><label for="int-coding">Coding</label>
-                <input type="checkbox" id="int-design" value="design"><label for="int-design">Design</label>
-                <input type="checkbox" id="int-datascience" value="datascience"><label for="int-datascience">Data Science</label>
-                <input type="checkbox" id="int-security" value="security" disabled><label for="int-security">Security (N/A)</label>
-            </p>
-            <p>
-                <input type="checkbox" id="terms" required><label for="terms">I agree to the Terms & Conditions *</label>
-            </p>
-        </fieldset>
-
-
-        <fieldset>
-            <legend>Textarea & File</legend>
-            <p>
-                <label for="biography">Biography:</label><br>
-                <textarea id="biography" cols="50" rows="6"></textarea>
-            </p>
-            <p>
-                <label for="profile-photo">Profile Photo:</label><br>
-                <input type="file" id="profile-photo">
-            </p>
-            <p>
-                <label for="documents">Upload Documents (multiple):</label><br>
-                <input type="file" id="documents" multiple>
-            </p>
-        </fieldset>
-
-
-        <fieldset>
-            <legend>Meter, Progress & Output</legend>
-            <p>
-                <label for="disk-usage">Disk Usage:</label><br>
-                <meter id="disk-usage" value="0.72" min="0" max="1">72%</meter> 72%
-            </p>
-            <p>
-                <label for="form-completion">Form Completion:</label><br>
-                <progress id="form-completion" value="60" max="100">60%</progress> 60%
-            </p>
-            <p>
-                Calculated Grade:<br>
-                <output id="calculated-grade">B+</output>
-            </p>
-        </fieldset>
-
-        <!-- SECTION 7: Hidden & Image Input -->
-        <fieldset>
-            <legend>Hidden & Image Input</legend>
-            <p>
-                Hidden Field (not visible): name="csrf_token" value="abc123xyz789secure"
-                <input type="hidden" name="csrf_token" value="abc123xyz789secure">
-            </p>
-            <p>
-                Image Submit Button:<br>
-                <input type="image" src="data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='100' height='30'><rect width='100' height='30' style='fill:%23f0f0f0;stroke:%23000;stroke-width:1'/><text x='10' y='20' font-family='sans-serif' font-size='12'>Submit form</text></svg>" alt="Submit form">
-            </p>
-        </fieldset>
-
-        <!-- SECTION 8: Buttons -->
-        <fieldset>
-            <legend>Buttons</legend>
-            <p>
-                <input type="submit" value="Submit Form">
-                <input type="reset" value="Reset">
-                <input type="button" value="Preview">
-                <input type="button" value="Save Draft">
-                <input type="button" value="Calculate Grade">
-                <input type="button" value="Clear All">
-            </p>
-        </fieldset>
-    </form>
+    <p style="color: hsl(240, 100%, 50%);">
+        Example 5: This text uses HSL (240, 100%, 50%).
+    </p>
 
 </body>
 </html>
