@@ -28,4 +28,4 @@ Emojis are characters from the UTF-8 character set. By declaring `<meta charset=
 ## How to Run
 1. Clone or download this repository:
    ```bash
-   git clone https://github.com
+ https://github.com/Surendra-Kumar-SK/Form.git
